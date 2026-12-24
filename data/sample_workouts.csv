@@ -1,0 +1,73 @@
+date,exercise,muscle,sets,reps,weight_kg
+2026-11-02,Squat,Legs,4,8,60.0
+2026-11-02,Romanian Deadlift,Legs,3,10,50.0
+2026-11-02,Leg Press,Legs,3,12,100.0
+2026-11-03,Bench Press,Chest,4,8,50.0
+2026-11-03,Incline Dumbbell Press,Chest,3,10,18
+2026-11-03,Overhead Press,Shoulders,3,8,25
+2026-11-05,Deadlift,Back,4,6,90.0
+2026-11-05,Barbell Row,Back,4,10,45.0
+2026-11-05,Lat Pulldown,Back,3,12,40.0
+2026-11-06,Incline Bench Press,Chest,3,10,40.0
+2026-11-06,Bicep Curl,Arms,3,12,12
+2026-11-06,Tricep Pushdown,Arms,3,12,20
+2026-11-09,Squat,Legs,4,8,62.5
+2026-11-09,Romanian Deadlift,Legs,3,10,52.5
+2026-11-09,Leg Press,Legs,3,12,102.5
+2026-11-10,Bench Press,Chest,4,8,52.5
+2026-11-10,Incline Dumbbell Press,Chest,3,10,19
+2026-11-10,Overhead Press,Shoulders,3,8,26
+2026-11-12,Deadlift,Back,4,6,92.5
+2026-11-12,Barbell Row,Back,4,10,47.5
+2026-11-12,Lat Pulldown,Back,3,12,42.5
+2026-11-13,Incline Bench Press,Chest,3,10,42.5
+2026-11-13,Bicep Curl,Arms,3,12,13
+2026-11-13,Tricep Pushdown,Arms,3,12,21
+2026-11-16,Squat,Legs,4,8,65.0
+2026-11-16,Romanian Deadlift,Legs,3,10,55.0
+2026-11-16,Leg Press,Legs,3,12,105.0
+2026-11-17,Bench Press,Chest,4,8,55.0
+2026-11-17,Incline Dumbbell Press,Chest,3,10,20
+2026-11-17,Overhead Press,Shoulders,3,8,27
+2026-11-19,Deadlift,Back,4,6,95.0
+2026-11-19,Barbell Row,Back,4,10,50.0
+2026-11-19,Lat Pulldown,Back,3,12,45.0
+2026-11-20,Incline Bench Press,Chest,3,10,45.0
+2026-11-20,Bicep Curl,Arms,3,12,14
+2026-11-20,Tricep Pushdown,Arms,3,12,22
+2026-11-23,Squat,Legs,4,8,67.5
+2026-11-23,Romanian Deadlift,Legs,3,10,57.5
+2026-11-23,Leg Press,Legs,3,12,107.5
+2026-11-24,Bench Press,Chest,4,8,57.5
+2026-11-24,Incline Dumbbell Press,Chest,3,10,21
+2026-11-24,Overhead Press,Shoulders,3,8,28
+2026-11-26,Deadlift,Back,4,6,97.5
+2026-11-26,Barbell Row,Back,4,10,52.5
+2026-11-26,Lat Pulldown,Back,3,12,47.5
+2026-11-27,Incline Bench Press,Chest,3,10,47.5
+2026-11-27,Bicep Curl,Arms,3,12,15
+2026-11-27,Tricep Pushdown,Arms,3,12,23
+2026-11-30,Squat,Legs,4,8,70.0
+2026-11-30,Romanian Deadlift,Legs,3,10,60.0
+2026-11-30,Leg Press,Legs,3,12,110.0
+2026-12-01,Bench Press,Chest,4,8,60.0
+2026-12-01,Incline Dumbbell Press,Chest,3,10,22
+2026-12-01,Overhead Press,Shoulders,3,8,29
+2026-12-03,Deadlift,Back,4,6,100.0
+2026-12-03,Barbell Row,Back,4,10,55.0
+2026-12-03,Lat Pulldown,Back,3,12,50.0
+2026-12-04,Incline Bench Press,Chest,3,10,50.0
+2026-12-04,Bicep Curl,Arms,3,12,16
+2026-12-04,Tricep Pushdown,Arms,3,12,24
+2026-12-07,Squat,Legs,4,8,72.5
+2026-12-07,Romanian Deadlift,Legs,3,10,62.5
+2026-12-07,Leg Press,Legs,3,12,112.5
+2026-12-08,Bench Press,Chest,4,8,62.5
+2026-12-08,Incline Dumbbell Press,Chest,3,10,23
+2026-12-08,Overhead Press,Shoulders,3,8,30
+2026-12-10,Deadlift,Back,4,6,102.5
+2026-12-10,Barbell Row,Back,4,10,57.5
+2026-12-10,Lat Pulldown,Back,3,12,52.5
+2026-12-11,Incline Bench Press,Chest,3,10,52.5
+2026-12-11,Bicep Curl,Arms,3,12,17
+2026-12-11,Tricep Pushdown,Arms,3,12,25
