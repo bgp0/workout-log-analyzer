@@ -1,0 +1,98 @@
+{
+  "entries": 72,
+  "training_days": 24,
+  "period": {
+    "from": "2026-11-02",
+    "to": "2026-12-11"
+  },
+  "total_volume_kg": 116712.0,
+  "weekly_volume_kg": {
+    "2026-W45": 17512.0,
+    "2026-W46": 18288.0,
+    "2026-W47": 19064.0,
+    "2026-W48": 19840.0,
+    "2026-W49": 20616.0,
+    "2026-W50": 21392.0
+  },
+  "muscle_volume_kg": {
+    "Legs": 45795.0,
+    "Back": 36150.0,
+    "Chest": 22815.0,
+    "Arms": 7992.0,
+    "Shoulders": 3960.0
+  },
+  "personal_records": {
+    "Barbell Row": {
+      "date": "2026-12-10",
+      "weight_kg": 57.5,
+      "reps": 10,
+      "estimated_1rm_kg": 76.7
+    },
+    "Bench Press": {
+      "date": "2026-12-08",
+      "weight_kg": 62.5,
+      "reps": 8,
+      "estimated_1rm_kg": 79.2
+    },
+    "Bicep Curl": {
+      "date": "2026-12-11",
+      "weight_kg": 17.0,
+      "reps": 12,
+      "estimated_1rm_kg": 23.8
+    },
+    "Deadlift": {
+      "date": "2026-12-10",
+      "weight_kg": 102.5,
+      "reps": 6,
+      "estimated_1rm_kg": 123.0
+    },
+    "Incline Bench Press": {
+      "date": "2026-12-11",
+      "weight_kg": 52.5,
+      "reps": 10,
+      "estimated_1rm_kg": 70.0
+    },
+    "Incline Dumbbell Press": {
+      "date": "2026-12-08",
+      "weight_kg": 23.0,
+      "reps": 10,
+      "estimated_1rm_kg": 30.7
+    },
+    "Lat Pulldown": {
+      "date": "2026-12-10",
+      "weight_kg": 52.5,
+      "reps": 12,
+      "estimated_1rm_kg": 73.5
+    },
+    "Leg Press": {
+      "date": "2026-12-07",
+      "weight_kg": 112.5,
+      "reps": 12,
+      "estimated_1rm_kg": 157.5
+    },
+    "Overhead Press": {
+      "date": "2026-12-08",
+      "weight_kg": 30.0,
+      "reps": 8,
+      "estimated_1rm_kg": 38.0
+    },
+    "Romanian Deadlift": {
+      "date": "2026-12-07",
+      "weight_kg": 62.5,
+      "reps": 10,
+      "estimated_1rm_kg": 83.3
+    },
+    "Squat": {
+      "date": "2026-12-07",
+      "weight_kg": 72.5,
+      "reps": 8,
+      "estimated_1rm_kg": 91.8
+    },
+    "Tricep Pushdown": {
+      "date": "2026-12-11",
+      "weight_kg": 25.0,
+      "reps": 12,
+      "estimated_1rm_kg": 35.0
+    }
+  }
+}
